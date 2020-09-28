@@ -10,12 +10,12 @@
 ----
 
 ## 🖍 Wireframe & Flow-Chart
-<img src="https://user-images.githubusercontent.com/62465445/91282194-fd263500-e7c3-11ea-9329-7cb7abdcf49c.png" width="80%"></img>
+<img src="https://user-images.githubusercontent.com/62465445/94394389-31f92380-0198-11eb-9478-4ffecc0a14a7.jpg" width="80%"></img>
 
 ----
 
 ## 🖌 Schema
-<img src="https://user-images.githubusercontent.com/59912499/91280944-76248d00-e7c2-11ea-9ee5-754d9442600f.png" width="80%"></img>
+<img src="https://user-images.githubusercontent.com/62465445/94394376-29a0e880-0198-11eb-979c-3fdfeaf2c1f0.png" width="80%"></img>
 
 ----
 
