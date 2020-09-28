@@ -20,7 +20,10 @@
 ----
 
 ## ⚙️ API
+### 초기 표 설정
 <img src="https://user-images.githubusercontent.com/64759538/91512086-222dbb80-e91c-11ea-8730-7e580cf68187.png" width="80%"></img>
+### 진행중인 API 공유링크
+https://documenter.getpostman.com/view/11915771/TVKBYJTu
 
 ----
 
