@@ -101,6 +101,8 @@ https://documenter.getpostman.com/view/11915771/TVKBYJTu
 
 
 
+
+
 ----
 
 ## ✔ Team Rules ✔ 
@@ -134,6 +136,10 @@ https://documenter.getpostman.com/view/11915771/TVKBYJTu
    -   백엔드 : 기능 구현 리스트업 단위
 
 ----
+
+
+
+
 
 ## About Team Members
 
